@@ -1,0 +1,47 @@
+# =========================================
+# GENIE INSTALLER- GLOBAL GITIGNORE
+# =========================================
+
+# 1. Python & Environments (BLOCK ALL)
+env/
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 2. Node.js & Next.js Frontend
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 3. Rust & Tauri (BLOCK HEAVY BUILD FILES)
+target/
+src-tauri/target/
+**/*.rs.bk
+
+# 4. AI Models & Audio (CRITICAL: GitHub will reject >100MB)
+src-tauri/models/*.bin
+*.wav
+
+# 5. Logs & Temporary Files
+*.log
+*install_log.txt
+logfile.txt
+*.zip
+*.exe
+*.msi
+.DS_Store
+Thumbs.db
+
+# =========================================
+# 6. SECRETS & CREDENTIALS (CRITICAL)
+# =========================================
+Genie_Engine/core/api_key.py
+*api_key*.py
+*.pem
+secrets.json

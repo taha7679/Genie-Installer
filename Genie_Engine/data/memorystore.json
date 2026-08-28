@@ -1,0 +1,66 @@
+{
+  "install_cmd::7zip::windows": {
+    "command": "winget install --id 7zip.7zip -e",
+    "description": "Install 7-Zip (AMD64) silently via winget."
+  },
+  "install_cmd::ircts desktop::windows": {
+    "command": "",
+    "description": "Error: Software not found"
+  },
+  "official_site::ircts desktop": "https://www.irctc.co.in/",
+  "install_cmd::postgresql::windows": {
+    "command": "winget install PostgreSQL.PostgreSQL --silent",
+    "description": "Install PostgreSQL silently using WinGet. Requires running the command prompt as administrator."
+  },
+  "official_site::postgresql": "https://www.postgresql.org/",
+  "install_cmd::vlc::windows": {
+    "command": "winget install VideoLAN.VLC --silent",
+    "description": "Installs VLC Media Player silently using Winget."
+  },
+  "install_cmd::irctc::windows": {
+    "command": "",
+    "description": "Error: Software not found"
+  },
+  "official_site::irctc": "https://www.irctc.co.in",
+  "site_behavior::www.postgresql.org": "MANUAL",
+  "install_cmd::jdk::windows": {
+    "command": "winget install EclipseFoundation.Temurin.17.JDK --accept-package-agreements --accept-source-agreements --silent",
+    "description": "Installs the Eclipse Temurin 17 LTS JDK (OpenJDK distribution) silently using the official Windows Package Manager (winget)."
+  },
+  "official_site::jdk": "https://www.oracle.com/java/technologies/downloads/",
+  "site_behavior::www.oracle.com": "MANUAL",
+  "install_cmd::7 zip::windows": {
+    "command": "winget install 7zip.7zip --silent",
+    "description": "Installs 7-Zip (64-bit) silently using the official Windows Package Manager (Winget)."
+  },
+  "install_cmd::oracle::windows": {
+    "command": "setup.exe -silent -responseFile C:\\path\\to\\your\\response_file.rsp",
+    "description": "Silent installation of Oracle Database via the Universal Installer (OUI). This method requires running the setup executable from the extracted installation directory and providing a fully pre-configured response file (.rsp)."
+  },
+  "official_site::oracle": "https://www.oracle.com",
+  "install_cmd::git::windows": {
+    "command": "winget install --id Git.Git -e --silent",
+    "description": "Install Git SCM silently via Winget (Windows Package Manager)."
+  },
+  "resume_state": null,
+  "installer_path::postgresql": "C:\\Users\\Md Asif Khan\\Downloads\\postgresql-17.7-2-windows-x64.exe",
+  "profile::postgresql": "service",
+  "installer_path::jdk": "C:\\Users\\Md Asif Khan\\Downloads\\jdk-25_windows-x64_bin.msi",
+  "profile::jdk": "runtime",
+  "install_cmd::redis::windows": {
+    "command": "winget install Redis.Redis --silent --accept-package-agreements --accept-source-agreements",
+    "description": "Installs the Redis Server (usually a stable community port or wrapper) via the official Windows Package Manager (Winget)."
+  },
+  "install_cmd::kotlin::windows": {
+    "command": "",
+    "description": "Error: Software not found"
+  },
+  "install_cmd::mysql::windows": {
+    "command": "winget install Oracle.MySQL.Server --id Oracle.MySQL.Server --silent --accept-package-agreements --accept-source-agreements",
+    "description": "Installs the MySQL Server component silently using Winget, the official Microsoft package manager."
+  },
+  "install_cmd::amazon::windows": {
+    "command": "winget install --id Amazon.Shopping --silent",
+    "description": "Installs the official Amazon Shopping application via WinGet."
+  }
+}

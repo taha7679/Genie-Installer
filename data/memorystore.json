@@ -1,0 +1,10 @@
+{
+  "install_cmd::vlc::windows": {
+    "command": "winget install --id VideoLAN.VLC -e --silent",
+    "description": "Installs VLC using WinGet silently."
+  },
+  "install_cmd::irctc::windows": {
+    "command": "",
+    "description": "Error: Software not found"
+  }
+}
