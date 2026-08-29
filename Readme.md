@@ -274,5 +274,9 @@ npm run tauri dev
 * Secure handling of secrets in a public Git repository through `.gitignore`, example configuration files, and removal of tracked secret files
 
 ---
+## 👨‍💻 Author
+
+**Md Taha Hasan**
+**LinkedIn:** <a href="https://www.linkedin.com/in/mdtahahasan/">Md Taha Hasan</a>🔗 
 
 
